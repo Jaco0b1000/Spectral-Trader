@@ -1,0 +1,26 @@
+START HERE
+
+This package contains all major files from the Spectral Cycle Trader research project.
+
+Recommended order:
+
+1. Read README.md.
+2. Read 04_documentation/01_PROJECT_OVERVIEW.md.
+3. Run the desktop app:
+   - Go to 01_main_desktop_app.
+   - Open the nested app folder if present.
+   - Run:
+       python setup_once.py
+       python run_app.py
+
+4. Run the Coinbase scanner:
+   - Go to 02_tools/tradability_scanners.
+   - Run:
+       python cross_exchange_tradability_scanner.py --exchange coinbase --symbols common --sample-seconds 900 --interval 5 --top 20
+
+5. Use Binance downloader for real historical data:
+   - Go to 02_tools/data_downloaders/multi_crypto_binance_downloader.
+   - Run RUN_DOWNLOADER_GUI.bat.
+
+6. Do not use real money with this package.
+   The main app is research/paper-only.

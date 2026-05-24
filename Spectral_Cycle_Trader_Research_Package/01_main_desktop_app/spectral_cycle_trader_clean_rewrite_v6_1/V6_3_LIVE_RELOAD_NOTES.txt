@@ -1,0 +1,10 @@
+v6.3 Live Settings Reload
+
+- Adds an 'Apply Settings While Running' button on the Live Paper tab.
+- You can change strategy settings on the Backtest tab and Poll seconds on the Live Paper tab, then apply them without stopping Live Paper.
+- The live quote/sample buffer is preserved.
+- The live loop uses the latest active settings snapshot each poll.
+- Evaluate seconds is honored during live paper, so polling can be fast while signal evaluation can be slower.
+- Minimum poll is 1 second.
+
+Real order placement is still not implemented.

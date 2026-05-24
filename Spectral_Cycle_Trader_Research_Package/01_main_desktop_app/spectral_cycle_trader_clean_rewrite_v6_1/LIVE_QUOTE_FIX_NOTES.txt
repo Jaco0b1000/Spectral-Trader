@@ -1,0 +1,7 @@
+This build fixes Robinhood live quote parsing.
+
+It now reads these observed Robinhood fields:
+- bid_inclusive_of_sell_spread
+- ask_inclusive_of_buy_spread
+
+Use Live Paper again with BTC-USD. No real orders are placed in Live Paper.

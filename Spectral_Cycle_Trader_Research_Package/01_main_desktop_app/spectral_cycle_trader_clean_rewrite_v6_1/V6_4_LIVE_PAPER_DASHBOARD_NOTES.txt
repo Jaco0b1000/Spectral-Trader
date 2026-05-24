@@ -1,0 +1,7 @@
+v6.4 Live Paper Dashboard
+
+- Adds a Live Paper Dashboard with fake cash, position, equity, realized/unrealized PnL, total return, fees, and trade count.
+- Adds a Reset Paper Account button. If live paper is running, it resets fake cash/position without clearing quote history.
+- Writes fake paper fills to live_paper_trades.csv.
+- Keeps v6.3 Apply Settings While Running and Robinhood quote parsing fix.
+- Live Paper still does not place real Robinhood orders.
